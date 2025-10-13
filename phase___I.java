@@ -105,7 +105,7 @@ public class phase___I{
                    // Here we will write code for "Display the key" 
                     // Ask the user to enter PIN for security
                     System.out.print("Enter your PIN to display the key: ");
-                    String enteredPin = input.nextLine();
+                     enteredPin = input.nextLine();
 
                     // Check if entered PIN is correct
                     if (!enteredPin.equals(pin)) {
